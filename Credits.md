@@ -19,7 +19,7 @@ Made with Unity and Pixel Crushers’ Dialogue System for Unity.
 
 ***
 
-### The following Assets were used in this project:
+### The following Unity Assets were used in this project:
 * [LowPoly Water by Ebru Dogan](https://assetstore.unity.com/packages/tools/particles-effects/lowpoly-water-107563)
 * [Furniture Kit by Kenny](https://www.kenney.nl/assets/furniture-kit)
 * [FREE Stylized PBR Textures Pack by Lumo Art 3D](https://assetstore.unity.com/packages/2d/textures-materials/free-stylized-pbr-textures-pack-111778)
