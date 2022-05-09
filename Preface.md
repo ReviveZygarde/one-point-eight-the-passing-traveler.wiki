@@ -6,4 +6,4 @@ The concept of this immersive town was a pretty grand way of conveying this one 
 
 ## Vision Document
 
-If you want to read up on my initial ideas for my project, I have a Vision document around the time of its inception. You can [read it here.](https://docs.google.com/document/d/1qNSPaL6c2-vwkgU9ue-pgTFchkHuRS2m-3KGSKHRCUE/edit?usp=sharing)
+If you want to read up on my initial ideas for my project, I have a Vision document that was made around the time of the project's inception. You can [read it here.](https://docs.google.com/document/d/1qNSPaL6c2-vwkgU9ue-pgTFchkHuRS2m-3KGSKHRCUE/edit?usp=sharing)
