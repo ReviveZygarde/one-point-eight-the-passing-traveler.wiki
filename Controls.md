@@ -1,4 +1,5 @@
 This is a simple guide for controlling the character and accessing the core features of the game.
+
 *The tutorial is also explained in-game when talking to CELL for the first time.
 
 * **W/A/S/D Keys** -> Character movement
