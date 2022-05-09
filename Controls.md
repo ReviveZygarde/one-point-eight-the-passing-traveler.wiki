@@ -5,7 +5,7 @@ This is a simple guide for controlling the character and accessing the core feat
 * **W/A/S/D Keys** -> Character movement
 * **[Left Shift]** -> Character will run while moving
 * **Mouse** -> Camera control and Menu navigation
-* **[Space]** -> Talk/interact with objects (if the name's overhead display is shown)
+* **[Space]** -> Talk/interact with characters/objects (if the name's overhead display is shown)
 * **[Esc] Key** -> Access the Quest Journal
 
 ***
