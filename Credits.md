@@ -1,4 +1,4 @@
-## 1.8: The Passing Visitor Credits
+## 1.8: The Passing Traveler Credits
 *The credits can also be viewed in-game, after watching the Ending.
 
 ***
