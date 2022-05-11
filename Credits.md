@@ -3,7 +3,7 @@
 
 ***
 
-### 2D NPC Designs by my friends at CAST phashion
+### 2D NPC Designs by my friends at CAST phashion (with permission)
 * HailHeer
 * Rynchi Mk. 9
 * Azurities
@@ -11,7 +11,7 @@
 * Leo341500
 * Mick
 
-2D character outlines and line-art made by me, with permission.
+2D character outlines and line-art made by me.
 
 ***
 
