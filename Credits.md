@@ -74,6 +74,11 @@ Creative Commons Attribution 4.0 International License.
 Under Creative Commons Attribution-NonCommercial
 3.0 Unported (CC BY-NC 3.0)
 
+***
+
+### Et cetera
+
+**Disclaimer:** This is a work of fiction. Any names, locations, organizations, etc. are purely coincidental and do not reflect their real-life counterparts.
 
 
 
