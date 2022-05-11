@@ -11,7 +11,7 @@
 * Leo341500
 * Mick
 
-2D character outlines and line-art made by me.
+2D character outlines and line-art made by me, with permission.
 
 ***
 
